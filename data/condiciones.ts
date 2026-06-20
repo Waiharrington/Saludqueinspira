@@ -8,6 +8,7 @@ export interface Condicion {
   nombre: string;
   descripcion: string;
   imagenes: ItemMultimedia[];
+  infografia?: string;
   meta: {
     title: string;
     description: string;
@@ -22,6 +23,7 @@ export const condicionesData: Condicion[] = [
     imagenes: [
       { thumbnail: "/2024/07/153.png", videoUrl: "https://www.youtube.com/embed/cwA2SUf3lHk" }
     ],
+    infografia: "/2024/08/ACIDO-URICO.png",
     meta: {
       title: "Ácido úrico y Gota - Salud que inspira",
       description: "Videos y testimonios sobre ácido úrico y gota y el Glutatión."
@@ -37,6 +39,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/08/alzheimer-1.png", videoUrl: "https://www.youtube.com/embed/0gt_50PZFws" },
       { thumbnail: "/2024/08/272.png", videoUrl: "https://www.youtube.com/embed/PeB-zMCOvas" }
     ],
+    infografia: "/2024/08/ALZHEIMER.png",
     meta: {
       title: "Alzheimer - Salud que inspira",
       description: "Videos y testimonios sobre alzheimer y el Glutatión."
@@ -54,6 +57,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/123.png", videoUrl: "https://www.youtube.com/embed/oMP6bngKgeI" },
       { thumbnail: "/2024/07/124.png", videoUrl: "https://www.youtube.com/embed/Ggmy4kuNwA4" }
     ],
+    infografia: "/2024/08/ALERGIAS.png",
     meta: {
       title: "Alergias - Salud que inspira",
       description: "Videos y testimonios sobre alergias y el Glutatión."
@@ -68,6 +72,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/09/149.png", videoUrl: "https://www.youtube.com/embed/Yt3vrPS_Mis" },
       { thumbnail: "/2024/09/150.png", videoUrl: "https://www.youtube.com/embed/vgIZSGX5IjU" }
     ],
+    infografia: "/2024/08/ALOPECIA.png",
     meta: {
       title: "Alopecia - Salud que inspira",
       description: "Videos y testimonios sobre alopecia y el Glutatión."
@@ -83,6 +88,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/09/121.png", videoUrl: "https://www.youtube.com/embed/y6ypiIcqcYE" },
       { thumbnail: "/2024/09/122.png", videoUrl: "https://www.youtube.com/embed/N44zBs39uec" }
     ],
+    infografia: "/2024/08/ANEMIA.png",
     meta: {
       title: "Anemia - Salud que inspira",
       description: "Videos y testimonios sobre anemia y el Glutatión."
@@ -98,6 +104,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/64.png", videoUrl: "https://www.youtube.com/embed/fqXGg3MVABQ" },
       { thumbnail: "/2024/07/65.png", videoUrl: "https://www.youtube.com/embed/ZNn95zbhlqg" }
     ],
+    infografia: "/2024/08/ASMA-1.png",
     meta: {
       title: "Asma - Salud que inspira",
       description: "Videos y testimonios sobre asma y el Glutatión."
@@ -113,6 +120,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/250.png", videoUrl: "https://www.youtube.com/embed/8UgDwa3D5f0" },
       { thumbnail: "/2024/07/251.png", videoUrl: "https://www.youtube.com/embed/rdKhqbqnVQw" }
     ],
+    infografia: "/2024/08/AUTISMO.png",
     meta: {
       title: "Autismo - Salud que inspira",
       description: "Videos y testimonios sobre autismo y el Glutatión."
@@ -126,6 +134,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/Amarillo-Profesional-Gradiente-Desarrollo-de-App-Publicacion-de-Instagram-2.png", videoUrl: "https://www.youtube.com/embed/ZzRHRW8BePY" },
       { thumbnail: "/2024/09/Amarillo-Profesional-Gradiente-Desarrollo-de-App-Publicacion-de-Instagram-6.png", videoUrl: "https://www.youtube.com/embed/7InutfTvavc" }
     ],
+    infografia: "/2024/08/BRONQUITIS.png",
     meta: {
       title: "Bronquitis - Salud que inspira",
       description: "Videos y testimonios sobre bronquitis y el Glutatión."
@@ -139,6 +148,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/09/peso1.png", videoUrl: "https://www.youtube.com/embed/pNyPngZvFj0" },
       { thumbnail: "/2024/09/peso2.png", videoUrl: "https://www.youtube.com/embed/J7oLT198b5Q" }
     ],
+    infografia: "/2024/09/SOBREPESO.png",
     meta: {
       title: "Bajar de Peso - Salud que inspira",
       description: "Videos y testimonios sobre bajar de peso y el Glutatión."
@@ -167,6 +177,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/06/8-1.png", videoUrl: "https://www.youtube.com/embed/_y5SsecXrKc" },
       { thumbnail: "/2024/06/9.png", videoUrl: "https://www.youtube.com/embed/NVwyGxXvL34" }
     ],
+    infografia: "/2024/08/CANCER-1.png",
     meta: {
       title: "Cáncer - Salud que inspira",
       description: "Videos y testimonios sobre cáncer y el Glutatión."
@@ -182,6 +193,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/162.png", videoUrl: "https://www.youtube.com/embed/fstLuMK22gE" },
       { thumbnail: "/2024/09/Amarillo-Profesional-Gradiente-Desarrollo-de-App-Publicacion-de-Instagram-7.png", videoUrl: "https://www.youtube.com/embed/JvosbP_nJdc" }
     ],
+    infografia: "/2024/08/COLITIS.png",
     meta: {
       title: "Colitis - Salud que inspira",
       description: "Videos y testimonios sobre colitis y el Glutatión."
@@ -199,6 +211,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/09/154.png", videoUrl: "https://www.youtube.com/embed/19Hm20XROjw" },
       { thumbnail: "/2024/09/153.png", videoUrl: "https://www.youtube.com/embed/ZWRBzz6aIDM" }
     ],
+    infografia: "/2024/09/CONVULSIONES.png",
     meta: {
       title: "Convulsiones y Epilepsia - Salud que inspira",
       description: "Videos y testimonios sobre convulsiones y epilepsia y el Glutatión."
@@ -214,6 +227,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/88.png", videoUrl: "https://www.youtube.com/embed/4i1BW_ADQuI" },
       { thumbnail: "/2024/07/89.png", videoUrl: "https://www.youtube.com/embed/oXTFt9-Cdrg" }
     ],
+    infografia: "/2024/08/PROBLEMAS-CARDIACOS.png",
     meta: {
       title: "Insuficiencia cardíaca - Salud que inspira",
       description: "Videos y testimonios sobre insuficiencia cardíaca y el Glutatión."
@@ -229,6 +243,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/171.png", videoUrl: "https://www.youtube.com/embed/y6ypiIcqcYE" },
       { thumbnail: "/2024/09/Amarillo-Profesional-Gradiente-Desarrollo-de-App-Publicacion-de-Instagram-8.png", videoUrl: "https://www.youtube.com/embed/GuI-ty5RjQ8" }
     ],
+    infografia: "/2024/08/CALCULOS-RENALES.png",
     meta: {
       title: "Cálculos - Salud que inspira",
       description: "Videos y testimonios sobre cálculos y el Glutatión."
@@ -266,6 +281,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/242.png", videoUrl: "https://www.youtube.com/embed/xuXYkMolaWo" },
       { thumbnail: "/2024/07/243.png", videoUrl: "https://www.youtube.com/embed/KzQXKxQW3js" }
     ],
+    infografia: "/2024/08/ARTRITIS-ARTROSIS-Y-ARTICULACIONES.png",
     meta: {
       title: "Articulaciones deficientes - Salud que inspira",
       description: "Videos y testimonios sobre articulaciones deficientes y el Glutatión."
@@ -284,6 +300,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/09/166.png", videoUrl: "https://www.youtube.com/embed/4iJy1jeasCI" },
       { thumbnail: "/2024/09/167.png", videoUrl: "https://www.youtube.com/embed/6Mh4ZJgy6vI" }
     ],
+    infografia: "/2024/08/EL-CEREBRO.png",
     meta: {
       title: "Daño cerebral - Salud que inspira",
       description: "Videos y testimonios sobre daño cerebral y el Glutatión."
@@ -297,6 +314,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/71.png", videoUrl: "https://www.youtube.com/embed/_eoAt_F2_JY" },
       { thumbnail: "/2024/09/Amarillo-Profesional-Gradiente-Desarrollo-de-App-Publicacion-de-Instagram-10.png", videoUrl: "https://www.youtube.com/embed/N8X6Q7PXess" }
     ],
+    infografia: "/2024/08/DENGUE.png",
     meta: {
       title: "Dengue - Salud que inspira",
       description: "Videos y testimonios sobre dengue y el Glutatión."
@@ -314,6 +332,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/264.png", videoUrl: "https://www.youtube.com/embed/_eQQuRpgef4" },
       { thumbnail: "/2024/07/265.png", videoUrl: "https://www.youtube.com/embed/H_vZLwOtj2U" }
     ],
+    infografia: "/2024/08/DEPORTISTAS.png",
     meta: {
       title: "Deportistas - Salud que inspira",
       description: "Videos y testimonios sobre deportistas y el Glutatión."
@@ -335,6 +354,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/06/dddd-2.png", videoUrl: "https://www.youtube.com/embed/9qAccrlQ_Bw" },
       { thumbnail: "/2024/06/dddd-3.png", videoUrl: "https://www.youtube.com/embed/WxiQGnW1r88" }
     ],
+    infografia: "/2024/08/DIABETES.png",
     meta: {
       title: "Diabetes - Salud que inspira",
       description: "Videos y testimonios sobre diabetes y el Glutatión."
@@ -348,6 +368,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/173.png", videoUrl: "https://www.youtube.com/embed/Nz5cr0bjwSo" },
       { thumbnail: "/2024/09/Amarillo-Profesional-Gradiente-Desarrollo-de-App-Publicacion-de-Instagram-11.png", videoUrl: "https://www.youtube.com/embed/ggCiFTheiww" }
     ],
+    infografia: "/2024/08/ENFERMEDAD-BUCAL.png",
     meta: {
       title: "Enfermedad bucal - Salud que inspira",
       description: "Videos y testimonios sobre enfermedad bucal y el Glutatión."
@@ -360,6 +381,7 @@ export const condicionesData: Condicion[] = [
     imagenes: [
       { thumbnail: "/2024/07/81.png", videoUrl: "https://www.youtube.com/embed/ZzRHRW8BePY" }
     ],
+    infografia: "/2024/08/ENDOMETRIOSIS.png",
     meta: {
       title: "Endometriosis - Salud que inspira",
       description: "Videos y testimonios sobre endometriosis y el Glutatión."
@@ -376,6 +398,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/79.png", videoUrl: "https://www.youtube.com/embed/NdXG3wt2uMM" },
       { thumbnail: "/2024/09/Amarillo-Profesional-Gradiente-Desarrollo-de-App-Publicacion-de-Instagram-14.png", videoUrl: "https://www.youtube.com/embed/o9hl8d4iF_Q" }
     ],
+    infografia: "/2024/08/FERTILIDAD.png",
     meta: {
       title: "Embarazo y fertilidad - Salud que inspira",
       description: "Videos y testimonios sobre embarazo y fertilidad y el Glutatión."
@@ -400,6 +423,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/195.png", videoUrl: "https://www.youtube.com/embed/nC8Sr0mqOd8" },
       { thumbnail: "/2024/07/192.png", videoUrl: "https://www.youtube.com/embed/5IoO1yJYzMg" }
     ],
+    infografia: "/2024/08/ENFERMEDADES-AUTOINMUNES.png",
     meta: {
       title: "Enfermedades autoinmunes - Salud que inspira",
       description: "Videos y testimonios sobre enfermedades autoinmunes y el Glutatión."
@@ -412,6 +436,7 @@ export const condicionesData: Condicion[] = [
     imagenes: [
       { thumbnail: "/2024/07/91.png", videoUrl: "https://www.youtube.com/embed/o9P8r9oeEsE" }
     ],
+    infografia: "/2024/08/ESQUIZOFRENIA.png",
     meta: {
       title: "Esquizofrenia - Salud que inspira",
       description: "Videos y testimonios sobre esquizofrenia y el Glutatión."
@@ -427,6 +452,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/09/107.png", videoUrl: "https://www.youtube.com/embed/83NRGYNKQIQ" },
       { thumbnail: "/2024/09/108.png", videoUrl: "https://www.youtube.com/embed/6GE5zhejaPI" }
     ],
+    infografia: "/2024/08/DEPRESION.png",
     meta: {
       title: "Salud mental - Salud que inspira",
       description: "Videos y testimonios sobre salud mental y el Glutatión."
@@ -446,6 +472,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/214.png", videoUrl: "https://www.youtube.com/embed/UIdO6X41yeg" },
       { thumbnail: "/2024/07/215.png", videoUrl: "https://www.youtube.com/embed/19Hm20XROjw" }
     ],
+    infografia: "/2024/08/FIBROMIALGIA.png",
     meta: {
       title: "Fibromialgia - Salud que inspira",
       description: "Videos y testimonios sobre fibromialgia y el Glutatión."
@@ -461,6 +488,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/246.png", videoUrl: "https://www.youtube.com/embed/fT5OzpyPta8" },
       { thumbnail: "/2024/09/Amarillo-Profesional-Gradiente-Desarrollo-de-App-Publicacion-de-Instagram-3-1.png", videoUrl: "https://www.youtube.com/embed/TNQtJ3SwjHw" }
     ],
+    infografia: "/2024/08/FRACTURAS.png",
     meta: {
       title: "Fracturas - Salud que inspira",
       description: "Videos y testimonios sobre fracturas y el Glutatión."
@@ -474,6 +502,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/137.png", videoUrl: "https://www.youtube.com/embed/g48u-6tF8RQ" },
       { thumbnail: "/2024/09/Amarillo-Profesional-Gradiente-Desarrollo-de-App-Publicacion-de-Instagram-4-1.png", videoUrl: "https://www.youtube.com/embed/VgMByTowJhQ" }
     ],
+    infografia: "/2024/08/GASTRITIS.png",
     meta: {
       title: "Gastritis - Salud que inspira",
       description: "Videos y testimonios sobre gastritis y el Glutatión."
@@ -487,6 +516,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/126.png", videoUrl: "https://www.youtube.com/embed/S__ic_9jOPk" },
       { thumbnail: "/2024/09/Amarillo-Profesional-Gradiente-Desarrollo-de-App-Publicacion-de-Instagram-5-1.png", videoUrl: "https://www.youtube.com/embed/33ByxdrAorI" }
     ],
+    infografia: "/2024/08/HELICOBACTER-PILORY.png",
     meta: {
       title: "Helicobacter pylori - Salud que inspira",
       description: "Videos y testimonios sobre helicobacter pylori y el Glutatión."
@@ -500,6 +530,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/134.png", videoUrl: "https://www.youtube.com/embed/nbex295o-Co" },
       { thumbnail: "/2024/07/135.png", videoUrl: "https://www.youtube.com/embed/y6HeetBLN4A" }
     ],
+    infografia: "/2024/08/HEMORROIDES.png",
     meta: {
       title: "Hemorroides - Salud que inspira",
       description: "Videos y testimonios sobre hemorroides y el Glutatión."
@@ -514,6 +545,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/09/71.png", videoUrl: "https://www.youtube.com/embed/_Liyt7egeYc" },
       { thumbnail: "/2024/09/72.png", videoUrl: "https://www.youtube.com/embed/Oo54NzNYfeU" }
     ],
+    infografia: "/2024/08/HERPES.png",
     meta: {
       title: "Herpes - Salud que inspira",
       description: "Videos y testimonios sobre herpes y el Glutatión."
@@ -528,6 +560,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/176.png", videoUrl: "https://www.youtube.com/embed/HNI--Fgh1m0" },
       { thumbnail: "/2024/07/177.png", videoUrl: "https://www.youtube.com/embed/5RE8HgWDDuA" }
     ],
+    infografia: "/2024/08/HIGADO-GRASO.png",
     meta: {
       title: "Hígado graso - Salud que inspira",
       description: "Videos y testimonios sobre hígado graso y el Glutatión."
@@ -541,6 +574,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/128.png", videoUrl: "https://www.youtube.com/embed/tx3WNKmgg4g" },
       { thumbnail: "/2024/08/Amarillo-Profesional-Gradiente-Desarrollo-de-App-Publicacion-de-Instagram-4.png", videoUrl: "https://www.youtube.com/embed/sjs-nAVbC6o" }
     ],
+    infografia: "/2024/08/HIPERTENSION.png",
     meta: {
       title: "Hipertensión - Salud que inspira",
       description: "Videos y testimonios sobre hipertensión y el Glutatión."
@@ -555,6 +589,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/131.png", videoUrl: "https://www.youtube.com/embed/UkkLDnv6rps" },
       { thumbnail: "/2024/07/132.png", videoUrl: "https://www.youtube.com/embed/MKbCcxJNoLE" }
     ],
+    infografia: "/2024/08/PROBLEMAS-CON-LA-VISTA.png",
     meta: {
       title: "Problemas visuales - Salud que inspira",
       description: "Videos y testimonios sobre problemas visuales y el Glutatión."
@@ -568,6 +603,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/73.png", videoUrl: "https://www.youtube.com/embed/2YtDPoiIM-g" },
       { thumbnail: "/2024/09/Amarillo-Profesional-Gradiente-Desarrollo-de-App-Publicacion-de-Instagram.png", videoUrl: "https://www.youtube.com/embed/IUniBOQylr8" }
     ],
+    infografia: "/2024/08/CIRCULACION.png",
     meta: {
       title: "Mala circulación - Salud que inspira",
       description: "Videos y testimonios sobre mala circulación y el Glutatión."
@@ -585,6 +621,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/114.png", videoUrl: "https://www.youtube.com/embed/JJ8d_Dj97I0" },
       { thumbnail: "/2024/09/Amarillo-Profesional-Gradiente-Desarrollo-de-App-Publicacion-de-Instagram-1.png", videoUrl: "https://www.youtube.com/embed/MeyHN5ZFh6Y" }
     ],
+    infografia: "/2024/08/ENVEJECIMIENTO-SALUDABLE.png",
     meta: {
       title: "Malestares generales - Salud que inspira",
       description: "Videos y testimonios sobre malestares generales y el Glutatión."
@@ -600,6 +637,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/157.png", videoUrl: "https://www.youtube.com/embed/EVEN7r1NwZ0" },
       { thumbnail: "/2024/07/158.png", videoUrl: "https://www.youtube.com/embed/q1OxsBsbJLg" }
     ],
+    infografia: "/2024/08/MENOPAUSIA.png",
     meta: {
       title: "Menopausia - Salud que inspira",
       description: "Videos y testimonios sobre menopausia y el Glutatión."
@@ -613,6 +651,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/141.png", videoUrl: "https://www.youtube.com/embed/z-hjsAQbL9Y" },
       { thumbnail: "/2024/09/Amarillo-Profesional-Gradiente-Desarrollo-de-App-Publicacion-de-Instagram-6-1.png", videoUrl: "https://www.youtube.com/embed/RPjl_T3OP_U" }
     ],
+    infografia: "/2024/08/PARALISIS-FACIAL.png",
     meta: {
       title: "Parálisis facial - Salud que inspira",
       description: "Videos y testimonios sobre parálisis facial y el Glutatión."
@@ -629,6 +668,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/09/333333.png", videoUrl: "https://www.youtube.com/embed/3oFwVZn2j-8" },
       { thumbnail: "/2024/09/44444.png", videoUrl: "https://www.youtube.com/embed/rTyl1MDx9Qg" }
     ],
+    infografia: "/2024/08/PARKINSON.png",
     meta: {
       title: "Parkinson - Salud que inspira",
       description: "Videos y testimonios sobre parkinson y el Glutatión."
@@ -642,6 +682,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/107.png", videoUrl: "https://www.youtube.com/embed/-qckD5gFqYs" },
       { thumbnail: "/2024/07/108.png", videoUrl: "https://www.youtube.com/embed/ZWRBzz6aIDM" }
     ],
+    infografia: "/2024/08/PERITONITIS.png",
     meta: {
       title: "Peritonitis - Salud que inspira",
       description: "Videos y testimonios sobre peritonitis y el Glutatión."
@@ -658,6 +699,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/09/184.png", videoUrl: "https://www.youtube.com/embed/C5Pn9M46Kq4" },
       { thumbnail: "/2024/09/185.png", videoUrl: "https://www.youtube.com/embed/w6eqF1mSpII" }
     ],
+    infografia: "/2024/08/PROBLEMAS-EN-LA-PIEL.png",
     meta: {
       title: "Problemas en la piel - Salud que inspira",
       description: "Videos y testimonios sobre problemas en la piel y el Glutatión."
@@ -674,6 +716,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/200.png", videoUrl: "https://www.youtube.com/embed/IMPvpsAhK1E" },
       { thumbnail: "/2024/07/201.png", videoUrl: "https://www.youtube.com/embed/6MY-U95CW78" }
     ],
+    infografia: "/2024/08/PROBLEMAS-RENALES-1.png",
     meta: {
       title: "Problemas renales - Salud que inspira",
       description: "Videos y testimonios sobre problemas renales y el Glutatión."
@@ -689,6 +732,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/166.png", videoUrl: "https://www.youtube.com/embed/VCXwNJJrQOY" },
       { thumbnail: "/2024/07/167.png", videoUrl: "https://www.youtube.com/embed/aoK5m8EdJeY" }
     ],
+    infografia: "/2024/08/PROSTATA.png",
     meta: {
       title: "Próstata - Salud que inspira",
       description: "Videos y testimonios sobre próstata y el Glutatión."
@@ -704,6 +748,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/97.png", videoUrl: "https://www.youtube.com/embed/5IoO1yJYzMg" },
       { thumbnail: "/2024/07/98.png", videoUrl: "https://www.youtube.com/embed/2YtDPoiIM-g" }
     ],
+    infografia: "/2024/08/PROBLEMAS-RESPIRATORIOS.png",
     meta: {
       title: "Pulmones - Salud que inspira",
       description: "Videos y testimonios sobre pulmones y el Glutatión."
@@ -722,6 +767,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/09/Amarillo-Profesional-Gradiente-Desarrollo-de-App-Publicacion-de-Instagram-4.png", videoUrl: "https://www.youtube.com/embed/hou5Z5hrCWI" },
       { thumbnail: "/2024/08/Amarillo-Profesional-Gradiente-Desarrollo-de-App-Publicacion-de-Instagram-2.png", videoUrl: "https://www.youtube.com/embed/PEJWE89lF10" }
     ],
+    infografia: "/2024/08/QUISTES-EN-OVARIOS.png",
     meta: {
       title: "Quistes y miomas - Salud que inspira",
       description: "Videos y testimonios sobre quistes y miomas y el Glutatión."
@@ -734,6 +780,7 @@ export const condicionesData: Condicion[] = [
     imagenes: [
       { thumbnail: "/2024/07/sensibilidad-quimica.png", videoUrl: "https://www.youtube.com/embed/gsaa8kbhiRE" }
     ],
+    infografia: "/2024/08/SENSIBILIDAD-QUIMICA-MULTIPLE.png",
     meta: {
       title: "Sensibilidad química múltiple - Salud que inspira",
       description: "Videos y testimonios sobre sensibilidad química múltiple y el Glutatión."
@@ -747,6 +794,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/tendinitis.png", videoUrl: "https://www.youtube.com/embed/3t5KhBnzbBo" },
       { thumbnail: "/2024/09/tendinitis.png", videoUrl: "https://www.youtube.com/embed/CtCgjerUVAo" }
     ],
+    infografia: "/2024/08/TENDINITIS.png",
     meta: {
       title: "Tendinitis - Salud que inspira",
       description: "Videos y testimonios sobre tendinitis y el Glutatión."
@@ -762,6 +810,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/205.png", videoUrl: "https://www.youtube.com/embed/pRiWq1lW1Ek" },
       { thumbnail: "/2024/07/206.png", videoUrl: "https://www.youtube.com/embed/rMLqrrTQPk0" }
     ],
+    infografia: "/2024/08/TIROIDES.png",
     meta: {
       title: "Problemas en tiroides - Salud que inspira",
       description: "Videos y testimonios sobre problemas en tiroides y el Glutatión."
@@ -777,6 +826,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/181.png", videoUrl: "https://www.youtube.com/embed/IaHF-LSEON4" },
       { thumbnail: "/2024/07/182.png", videoUrl: "https://www.youtube.com/embed/az34yFStQAk" }
     ],
+    infografia: "/2024/08/NODULOS-O-TUMORES.png",
     meta: {
       title: "Tumores - Salud que inspira",
       description: "Videos y testimonios sobre tumores y el Glutatión."
@@ -790,6 +840,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/83.png", videoUrl: "https://www.youtube.com/embed/ZzRHRW8BePY" },
       { thumbnail: "/2024/07/84.png", videoUrl: "https://www.youtube.com/embed/fstLuMK22gE" }
     ],
+    infografia: "/2024/08/ULCERAS.png",
     meta: {
       title: "Úlceras - Salud que inspira",
       description: "Videos y testimonios sobre úlceras y el Glutatión."
@@ -807,6 +858,7 @@ export const condicionesData: Condicion[] = [
       { thumbnail: "/2024/07/257.png", videoUrl: "https://www.youtube.com/embed/pkn75HlLfu8" },
       { thumbnail: "/2024/07/258.png", videoUrl: "https://www.youtube.com/embed/ZzRHRW8BePY" }
     ],
+    infografia: "/2024/08/VPH.png",
     meta: {
       title: "Virus - Salud que inspira",
       description: "Videos y testimonios sobre virus y el Glutatión."

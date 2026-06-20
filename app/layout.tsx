@@ -1,12 +1,19 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Poppins, Lato } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
-const inter = Inter({
+const poppins = Poppins({
   subsets: ["latin"],
-  variable: "--font-sans",
+  variable: "--font-heading",
+  weight: ["600", "700"],
+});
+
+const lato = Lato({
+  subsets: ["latin"],
+  variable: "--font-body",
+  weight: ["400", "700"],
 });
 
 export const metadata: Metadata = {
@@ -20,8 +27,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es" className={`${inter.variable} dark`}>
-      <body className="flex flex-col min-h-screen bg-zinc-950 text-zinc-50 antialiased">
+    <html lang="es" className={`${poppins.variable} ${lato.variable}`}>
+      <body className="flex flex-col min-h-screen antialiased">
         <Navbar />
         <main className="flex-grow">{children}</main>
         <Footer />
