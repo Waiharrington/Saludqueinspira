@@ -21,8 +21,8 @@ export const condicionesData: Condicion[] = [
     descripcion: "Información y testimonios sobre el manejo del ácido úrico elevado y los ataques de gota.",
     imagenes: [
       {
-        thumbnail: "https://saludqueinspira.com/wp-content/uploads/2024/08/19.png",
-        videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+        thumbnail: "/2024/08/19.png",
+        videoUrl: "https://www.youtube.com/embed/U1jJIAiPl-8"
       }
     ],
     meta: {
@@ -36,8 +36,8 @@ export const condicionesData: Condicion[] = [
     descripcion: "Apoyo e información científica sobre el cuidado del cerebro y el Alzheimer.",
     imagenes: [
       {
-        thumbnail: "https://saludqueinspira.com/wp-content/uploads/2024/08/20.png",
-        videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+        thumbnail: "/2024/08/20.png",
+        videoUrl: "https://www.youtube.com/embed/Z-IFfGp5VfU"
       }
     ],
     meta: {
@@ -51,8 +51,8 @@ export const condicionesData: Condicion[] = [
     descripcion: "Fortalecimiento inmunitario frente a reacciones alérgicas comunes.",
     imagenes: [
       {
-        thumbnail: "https://saludqueinspira.com/wp-content/uploads/2024/06/21.png",
-        videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+        thumbnail: "/2024/06/21.png",
+        videoUrl: "https://www.youtube.com/embed/XpqHDUVM2bM"
       }
     ],
     meta: {
@@ -66,12 +66,12 @@ export const condicionesData: Condicion[] = [
     descripcion: "Regulación de glucosa, prevención de secuelas y testimonios de pacientes.",
     imagenes: [
       {
-        thumbnail: "https://saludqueinspira.com/wp-content/uploads/2024/06/dddd-4.png",
-        videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+        thumbnail: "/2024/06/dddd-4.png",
+        videoUrl: "https://www.youtube.com/embed/5h6Wl5Jlb_c"
       },
       {
-        thumbnail: "https://saludqueinspira.com/wp-content/uploads/2024/06/dddd-5.png",
-        videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+        thumbnail: "/2024/06/dddd-5.png",
+        videoUrl: "https://www.youtube.com/embed/RH1SHjUsRV8"
       }
     ],
     meta: {
@@ -85,8 +85,8 @@ export const condicionesData: Condicion[] = [
     descripcion: "Salud cardiovascular, presión arterial y cuidado del sistema circulatorio.",
     imagenes: [
       {
-        thumbnail: "https://saludqueinspira.com/wp-content/uploads/2024/08/23.png",
-        videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+        thumbnail: "/2024/08/23.png",
+        videoUrl: "https://www.youtube.com/embed/tPADgdHlwcQ"
       }
     ],
     meta: {
@@ -155,7 +155,7 @@ export const condicionesCompletas: Condicion[] = todasLasCondicionesKeys.map(key
   const existente = condicionesData.find(c => c.slug === key);
   if (existente) return existente;
   
-  // Si no está definido, creamos un placeholder agradable con imágenes de ejemplo de WordPress
+  // Si no está definido, creamos un placeholder agradable con imágenes locales
   const nombreLegible = key
     .split("-")
     .map(word => word.charAt(0).toUpperCase() + word.slice(1))
@@ -167,8 +167,8 @@ export const condicionesCompletas: Condicion[] = todasLasCondicionesKeys.map(key
     descripcion: `Información, videos y testimonios de especialistas sobre la prevención y tratamiento de ${nombreLegible}.`,
     imagenes: [
       {
-        thumbnail: "https://saludqueinspira.com/wp-content/uploads/2024/08/Amarillo-Profesional-Gradiente-Desarrollo-de-App-Publicacion-de-Instagram-3.png",
-        videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+        thumbnail: "/2024/08/Amarillo-Profesional-Gradiente-Desarrollo-de-App-Publicacion-de-Instagram-3.png",
+        videoUrl: "https://www.youtube.com/embed/UBg6lY7aWPo"
       }
     ],
     meta: {
